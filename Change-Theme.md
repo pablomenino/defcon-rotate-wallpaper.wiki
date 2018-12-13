@@ -11,8 +11,8 @@ Example (select Defcon theme)
 
 # Config
 [theme]
-# default_theme = Global-Map
-default_theme = CampoSanto
+default_theme = Global-Map
+# default_theme = CampoSanto
 ```
 
 Example (select Campos Santos theme)
@@ -24,6 +24,6 @@ Example (select Campos Santos theme)
 
 # Config
 [theme]
-default_theme = Global-Map
-# default_theme = CampoSanto
+# default_theme = Global-Map
+default_theme = CampoSanto
 ```
